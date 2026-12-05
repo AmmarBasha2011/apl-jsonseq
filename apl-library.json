@@ -1,0 +1,20 @@
+{
+  "name": "jsonseq",
+  "package": "jsonseq",
+  "version": "1.0.0",
+  "title": "مكتبة jsonseq — مكتبة jsonseq للغة APL للغة APL",
+  "description": "مكتبة jsonseq للغة APL. كلمات عربية للغة APL تلف حزمة jsonseq.",
+  "entry": "jsonseq_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonseq"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonseq"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonseq"
+}
